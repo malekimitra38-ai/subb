@@ -1,0 +1,8 @@
+name = "subb"
+main = "src/worker.ts"
+compatibility_date = "2024-05-29"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "settings", id = "7052226ce2c5485db1874e3cbb0b7ad6" }
+]
